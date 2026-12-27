@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flipkart Sahayak prototype</title>
+<meta name="description" content="Concept prototype of a Hindi and English voice support agent with a live tool trace.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232874f0'/%3E%3Crect x='12' y='6' width='8' height='13' rx='4' fill='%23ffe11b'/%3E%3Cpath d='M8 15a8 8 0 0 0 16 0M16 23v4' stroke='%23fff' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Flipkart Sahayak</h1>
+    <p>A Hindi and English support agent for order status and returns. Speak or type in the phone, and see every action it takes in the trace.</p>
+  </div>
+  <p class="notice">Concept prototype with made-up customers and orders. Not affiliated with Flipkart.</p>
+</header>
+
+<main>
+  <section class="call" aria-label="Customer call">
+    <div class="setup">
+      <label for="caller">Caller</label>
+      <select id="caller"></select>
+      <button type="button" id="new">New call</button>
+    </div>
+    <div class="phone">
+      <div class="bar">
+        <span>Sahayak <small id="status">Ready</small></span>
+        <button type="button" id="voice" aria-pressed="true">Voice on</button>
+      </div>
+      <div id="log" role="log" aria-live="polite" tabindex="0" aria-label="Conversation"></div>
+      <div id="chips"></div>
+      <form id="form">
+        <label class="sr" for="msg">Message</label>
+        <input id="msg" autocomplete="off" placeholder="Bolkar ya likhkar poochiye">
+        <button type="submit" class="round send" aria-label="Send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <button type="button" class="round" id="mic" aria-label="Speak" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      </form>
+      <div class="miclang">
+        <label for="lang">Mic listens in</label>
+        <select id="lang"><option value="hi-IN">Hindi</option><option value="en-IN">English</option></select>
+        <span id="micnote" role="status"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="trace" aria-label="Agent trace">
+    <div class="head"><h2>Agent trace</h2><span id="count">0 tool calls</span></div>
+    <div id="trace" tabindex="0" aria-label="Trace steps"></div>
+    <div class="guards">
+      <h3>Guardrails in force</h3>
+      <ul id="guards">
+        <li data-g="confirm">Clear yes before any change</li>
+        <li data-g="handoff">Payments, complaints and anger go to a person</li>
+        <li data-g="fail">Hand off after 2 failed attempts <b id="fails">0 of 2</b></li>
+        <li data-g="pii">No address or payment details read aloud</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<section class="try">
+  <h2>Try a scripted call</h2>
+  <div id="scripts"></div>
+</section>
+
+<section class="evals">
+  <div class="head"><h2>Evals</h2><button type="button" id="run">Run again</button></div>
+  <p id="evalnote"></p>
+  <div id="tiles"></div>
+  <details><summary>See every scripted call</summary><ul id="cases"></ul></details>
+</section>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

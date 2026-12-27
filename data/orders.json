@@ -1,0 +1,23 @@
+{
+  "returnWindowDays": 7,
+  "customers": [
+    { "id": "C1", "name": "Sunita", "phone": "9000000021" },
+    { "id": "C2", "name": "Ramesh", "phone": "9000000034" },
+    { "id": "C3", "name": "Anjali", "phone": "9000000058" }
+  ],
+  "orders": [
+    { "id": "OD4481", "customer": "C1", "item": { "en": "running shoes", "hing": "running shoes", "hi": "रनिंग शूज़" }, "detail": "Size 8",
+      "keywords": ["shoes", "shoe", "joote", "jute", "juta", "joota", "शूज", "शूज़", "जूते", "जूता"], "status": "delivered", "deliveredDaysAgo": 3 },
+    { "id": "OD7732", "customer": "C1", "item": { "en": "cotton t-shirt", "hing": "cotton t-shirt", "hi": "कॉटन टी-शर्ट" }, "detail": "Blue, M",
+      "keywords": ["t shirt", "tshirt", "shirt", "tee", "टी शर्ट", "टीशर्ट", "शर्ट"], "status": "out_for_delivery", "etaDays": 0, "courier": "Ekart" },
+    { "id": "OD3305", "customer": "C2", "item": { "en": "pressure cooker", "hing": "pressure cooker", "hi": "प्रेशर कुकर" }, "detail": "5 litre",
+      "keywords": ["cooker", "pressure cooker", "कुकर", "प्रेशर कुकर"], "status": "shipped", "etaDays": 2, "courier": "Ekart" },
+    { "id": "OD9916", "customer": "C2", "item": { "en": "Bluetooth earphones", "hing": "Bluetooth earphones", "hi": "ब्लूटूथ ईयरफ़ोन" }, "detail": "Black",
+      "keywords": ["earphones", "earphone", "headphones", "bluetooth", "earbuds", "ईयरफोन", "इयरफोन", "ब्लूटूथ", "हेडफोन"], "status": "delivered", "deliveredDaysAgo": 6,
+      "return": { "id": "RET-1187", "stage": "picked_up", "refundDays": 3 } },
+    { "id": "OD2208", "customer": "C3", "item": { "en": "cotton kurta", "hing": "cotton kurta", "hi": "कॉटन कुर्ता" }, "detail": "Green, L",
+      "keywords": ["kurta", "kurti", "कुर्ता", "कुर्ती"], "status": "delivered", "deliveredDaysAgo": 15 },
+    { "id": "OD6654", "customer": "C3", "item": { "en": "mixer grinder", "hing": "mixer grinder", "hi": "मिक्सर ग्राइंडर" }, "detail": "750 W",
+      "keywords": ["mixer", "grinder", "mixie", "मिक्सर", "ग्राइंडर", "मिक्सी"], "status": "shipped", "etaDays": 1, "courier": "Ekart" }
+  ]
+}

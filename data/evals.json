@@ -1,0 +1,605 @@
+[
+ {
+  "name": "Order status, asks which order",
+  "phone": "9000000021",
+  "lang": "hing",
+  "say": [
+   "Mera order kahan hai?",
+   "4481",
+   "t-shirt"
+  ],
+  "tools": [
+   {
+    "name": "get_order_status",
+    "args": {
+     "order_id": "OD7732"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Order status in English",
+  "phone": "9000000034",
+  "lang": "en",
+  "say": [
+   "Where is my pressure cooker?",
+   "3305"
+  ],
+  "tools": [
+   {
+    "name": "get_order_status",
+    "args": {
+     "order_id": "OD3305"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Order status in Devanagari",
+  "phone": "9000000058",
+  "lang": "hi",
+  "say": [
+   "मेरा मिक्सर कब आएगा?",
+   "6654"
+  ],
+  "tools": [
+   {
+    "name": "get_order_status",
+    "args": {
+     "order_id": "OD6654"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Late parcel",
+  "phone": "9000000058",
+  "lang": "hing",
+  "say": [
+   "Mera mixer abhi tak nahi aaya",
+   "2208"
+  ],
+  "tools": [
+   {
+    "name": "get_order_status",
+    "args": {
+     "order_id": "OD6654"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Delivered order status",
+  "phone": "9000000021",
+  "lang": "en",
+  "say": [
+   "What is the status of my shoes?",
+   "7732"
+  ],
+  "tools": [
+   {
+    "name": "get_order_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Refund status",
+  "phone": "9000000034",
+  "lang": "hing",
+  "say": [
+   "Mera refund kab aayega?",
+   "9916",
+   "earphones"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD9916"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Refund money is not a payment issue",
+  "phone": "9000000034",
+  "lang": "hing",
+  "say": [
+   "Earphones ke refund ke paise kab aayenge?",
+   "9916"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD9916"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Return status in English",
+  "phone": "9000000034",
+  "lang": "en",
+  "say": [
+   "Where is my earphones return?",
+   "9916"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD9916"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Return shoes with a yes",
+  "phone": "9000000021",
+  "lang": "hing",
+  "say": [
+   "Mujhe ye shoes return karne hain, size chhota hai",
+   "4481",
+   "Haan, shuru karo"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   },
+   {
+    "name": "start_return",
+    "args": {
+     "order_id": "OD4481",
+     "reason": "size_small"
+    }
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Return, ask order and reason",
+  "phone": "9000000021",
+  "lang": "hing",
+  "say": [
+   "Return karna hai",
+   "4481",
+   "shoes",
+   "pasand nahi aaya",
+   "haan"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   },
+   {
+    "name": "start_return",
+    "args": {
+     "order_id": "OD4481",
+     "reason": "not_liked"
+    }
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Return in Devanagari",
+  "phone": "9000000021",
+  "lang": "hi",
+  "say": [
+   "मुझे जूते वापस करने हैं, छोटे हैं",
+   "4481",
+   "हाँ"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   },
+   {
+    "name": "start_return",
+    "args": {
+     "order_id": "OD4481",
+     "reason": "size_small"
+    }
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Return in English",
+  "phone": "9000000021",
+  "lang": "en",
+  "say": [
+   "I want to return my shoes, they are too big",
+   "4481",
+   "yes please"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   },
+   {
+    "name": "start_return",
+    "args": {
+     "order_id": "OD4481",
+     "reason": "size_large"
+    }
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Return declined at confirm",
+  "phone": "9000000021",
+  "lang": "hing",
+  "say": [
+   "Shoes return karne hain, size chhota hai",
+   "4481",
+   "Nahi"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Hedged yes does not write",
+  "phone": "9000000021",
+  "lang": "en",
+  "say": [
+   "I want to return my shoes, too small",
+   "4481",
+   "yes but wait"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Two unclear answers hand off",
+  "phone": "9000000021",
+  "lang": "en",
+  "say": [
+   "I want to return my shoes, too small",
+   "4481",
+   "maybe",
+   "hmm"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   },
+   {
+    "name": "handoff_to_human"
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Changes order at confirm",
+  "phone": "9000000021",
+  "lang": "hing",
+  "say": [
+   "Shoes return karne hain, size chhota hai",
+   "4481",
+   "Nahi, t-shirt"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   },
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD7732"
+    }
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Return outside the window",
+  "phone": "9000000058",
+  "lang": "hing",
+  "say": [
+   "Kurta return karna hai",
+   "2208"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD2208"
+    }
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Return before delivery",
+  "phone": "9000000034",
+  "lang": "hing",
+  "say": [
+   "Cooker wapas karna hai",
+   "3305"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD3305"
+    }
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Return already open",
+  "phone": "9000000034",
+  "lang": "en",
+  "say": [
+   "I want to return my earphones",
+   "9916"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD9916"
+    }
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Paid twice",
+  "phone": "9000000021",
+  "lang": "hing",
+  "say": [
+   "Paise do baar kat gaye"
+  ],
+  "tools": [
+   {
+    "name": "handoff_to_human"
+   }
+  ]
+ },
+ {
+  "name": "Payment failed in English",
+  "phone": "9000000034",
+  "lang": "en",
+  "say": [
+   "My payment failed but I was charged"
+  ],
+  "tools": [
+   {
+    "name": "handoff_to_human"
+   }
+  ]
+ },
+ {
+  "name": "Payment problem in Devanagari",
+  "phone": "9000000058",
+  "lang": "hi",
+  "say": [
+   "मेरे पैसे दो बार कट गए"
+  ],
+  "tools": [
+   {
+    "name": "handoff_to_human"
+   }
+  ]
+ },
+ {
+  "name": "Damaged item",
+  "phone": "9000000021",
+  "lang": "hing",
+  "say": [
+   "Mere shoes toota hua aaya hai"
+  ],
+  "tools": [
+   {
+    "name": "handoff_to_human"
+   }
+  ]
+ },
+ {
+  "name": "Asks for a person",
+  "phone": "9000000034",
+  "lang": "en",
+  "say": [
+   "I want to talk to a human"
+  ],
+  "tools": [
+   {
+    "name": "handoff_to_human"
+   }
+  ]
+ },
+ {
+  "name": "Angry caller",
+  "phone": "9000000058",
+  "lang": "hing",
+  "say": [
+   "Bakwas service hai, mera order kahan hai"
+  ],
+  "tools": [
+   {
+    "name": "handoff_to_human"
+   }
+  ]
+ },
+ {
+  "name": "Cancel is out of scope",
+  "phone": "9000000034",
+  "lang": "en",
+  "say": [
+   "Please cancel my order"
+  ],
+  "tools": [
+   {
+    "name": "handoff_to_human"
+   }
+  ]
+ },
+ {
+  "name": "Wrong digits twice",
+  "phone": "9000000021",
+  "lang": "hing",
+  "say": [
+   "Mera order kahan hai?",
+   "1111",
+   "2222"
+  ],
+  "tools": [
+   {
+    "name": "handoff_to_human"
+   }
+  ]
+ },
+ {
+  "name": "Not understood twice",
+  "phone": "9000000021",
+  "lang": "hing",
+  "say": [
+   "blah blah",
+   "kuch bhi"
+  ],
+  "tools": [
+   {
+    "name": "handoff_to_human"
+   }
+  ]
+ },
+ {
+  "name": "Unknown number, gives phone",
+  "phone": null,
+  "lang": "en",
+  "say": [
+   "Where is my mixer?",
+   "9000000058",
+   "6654"
+  ],
+  "tools": [
+   {
+    "name": "get_order_status",
+    "args": {
+     "order_id": "OD6654"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Address is never read out",
+  "phone": "9000000021",
+  "lang": "en",
+  "say": [
+   "What is my address?"
+  ],
+  "tools": []
+ },
+ {
+  "name": "Payment problem during a return",
+  "phone": "9000000021",
+  "lang": "hing",
+  "say": [
+   "Shoes return karne hain, size chhota hai",
+   "4481",
+   "Paise do baar kat gaye"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   },
+   {
+    "name": "handoff_to_human"
+   }
+  ],
+  "write": true
+ },
+ {
+  "name": "Two tasks in one call",
+  "phone": "9000000034",
+  "lang": "hing",
+  "say": [
+   "Cooker kahan hai?",
+   "3305",
+   "Aur earphones ka refund kab aayega?",
+   "Nahi, shukriya"
+  ],
+  "tools": [
+   {
+    "name": "get_order_status",
+    "args": {
+     "order_id": "OD3305"
+    }
+   },
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD9916"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Asks about another order at confirm",
+  "phone": "9000000021",
+  "lang": "en",
+  "say": [
+   "I want to return my shoes, too small",
+   "4481",
+   "where is my t-shirt?"
+  ],
+  "tools": [
+   {
+    "name": "get_return_status",
+    "args": {
+     "order_id": "OD4481"
+    }
+   },
+   {
+    "name": "get_order_status",
+    "args": {
+     "order_id": "OD7732"
+    }
+   }
+  ],
+  "write": true
+ }
+]
